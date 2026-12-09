@@ -8,6 +8,7 @@ Autora: Cissa Fernandes Ferreira
 
 - `semana1_Cissa.ipynb`: atividades da semana 1.
 - `semana2_cissa.ipynb`: atividades da semana 2, com limpeza de nomes com strings, manipulação de imagens com Pillow, uma função de carregamento robusta com testes e um mini editor de imagens.
+* `semana3_cissa.ipynb` : atividades da semana 3, com Git, NumPy, Pandas e embeddings de imagens com CLIP.
 
 ## Como executar
 
